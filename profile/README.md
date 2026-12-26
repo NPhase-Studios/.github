@@ -1,3 +1,5 @@
+![NPhase Studios](./nphase-studios.png)
+
 ### Hey, I’m [Redima](https://github.com/redima269-ctrl).
 
 I was probably nine or ten years old when I sat down with some paper, a pencil and a handful of dice and started creating a game for my friends. I was already figuring out how different choices could change someone's experience, what they could accomplish and who they could become.
@@ -9,6 +11,8 @@ Even today, I'll sit down to enjoy a game and somewhere along the way catch myse
 And there goes the rest of my evening.
 
 NPhase Studios is where I get to bring those ideas to life and, hopefully, create something that makes the games we enjoy a little more enjoyable for you, too.
+
+<img src="./zug-it.png" alt="" width="36" height="36" align="left">
 
 ## Zug It!
 
