@@ -83,4 +83,4 @@ You made a game I've loved for more than two decades that much more enjoyable, a
 If someone someday reinstalls World of Warcraft, sits down to get everything set up again and thinks, *“Oh, I've gotta get Zug It! back on here,”* I think that would be about the greatest compliment they could give me.
 
 — **Redima**  
-*Creative Director, NPhase Studios*
+*Creative Director, Designer & Developer · NPhase Studios*
