@@ -54,19 +54,25 @@ You don't even need to have my add-on installed to benefit from it.
 
 Those little things matter to me.
 
-### Behind Zug It!
+### Behind the Development of Zug It!
 
-I've invested a considerable amount of time into the design, organization and development of Zug It!, and I continue to do so as the project evolves.
+You’d be surprised how much time I’ll spend trying to save you a couple of clicks.
 
-I created the concept, direct its development, design its features and determine how its different systems should interact with one another. The Lua programming is carried out by AI-assisted coding agents under my direction.
+I’m building Zug It! solo. I design the features, lay out the interface and work out how the different systems fit together. A lot of that comes down to deciding what the add-on should remember, when it can trust that information and when it needs to check again.
 
-A great deal of my involvement also comes from investigating how the game behaves, understanding how its systems communicate, questioning implementation decisions and finding better ways to accomplish what I originally envisioned.
+Take that little gold border in **Snipe**. There’s a difference between *“I found ten Heavy Leather at your price”* and *“You can still buy ten at that price.”* At the Auction House, that difference can be a matter of seconds.
 
-I've lost count of how many times I've gone back to the drawing board because something that technically worked simply didn't feel right when I sat down to play.
+If somebody beats you to four of them, can you still get all ten without going over your limit? I’m still refining how Snipe handles those few seconds. I want Zug It! to do the checking and the math. Spending the gold is your call.
+
+When **Auto-Sell Junk** kept stopping after a few greys, I looked at how other add-ons handled it. My idea was to sell the eligible stacks in one pass and check the total at the end. I took that change back to the vendor, and it worked.
+
+For the programming, I use an *agentic workflow*. I work out what Zug It! needs to check and in what order. AI coding agents write the Lua under my direction, and I test it in the game. Sometimes they’ll suggest an approach I hadn’t considered. Other times I’ll dig into what WoW’s API actually returned, spot a flaw in the logic and come back with a different solution of my own.
+
+I’ve lost count of how many times I’ve gone back to the drawing board because something technically worked but just didn’t feel right when I sat down to play.
 
 I can be a little stubborn about that.
 
-But I'm also the person who logs into the game at the end of the day and uses what I've created. If something frustrates me, chances are it's going to frustrate someone else, too.
+I’m also the guy who logs in at the end of the day and uses what I’ve made. If something frustrates me, chances are it’s going to frustrate you, too.
 
 ### A personal thank you
 
